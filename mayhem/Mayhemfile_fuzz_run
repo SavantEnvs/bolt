@@ -1,0 +1,11 @@
+project: savantenvs/bolt
+target: fuzz_run
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_run/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_run
+    libfuzzer: true
+    timeout: 5

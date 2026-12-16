@@ -1,0 +1,14 @@
+import * from "../test"
+import "_scope"
+
+import "aliases"
+import "literals"
+import "bindings"
+import "inference/all"
+import "order"
+import "annotations"
+import "defaults"
+import "metamethods"
+import "errors/all"
+
+pop_scope() 

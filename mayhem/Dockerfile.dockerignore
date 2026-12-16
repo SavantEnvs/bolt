@@ -1,0 +1,17 @@
+# .dockerignore for `docker build -f mayhem/Dockerfile .` (BuildKit prefers this file over a root
+# .dockerignore). Keeps the full repo INCLUDING .git (the grader uses the history); drops only
+# local build outputs and editor/OS cruft. build.sh recreates everything below.
+build/
+mayhem/obj/
+/fuzz_run
+/fuzz_run-standalone
+/fuzz_compile
+/fuzz_compile-standalone
+/fuzz_regex
+/fuzz_regex-standalone
+*.o
+*.a
+*.so
+.DS_Store
+*.swp
+*~

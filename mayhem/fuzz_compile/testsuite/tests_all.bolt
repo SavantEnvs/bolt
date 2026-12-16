@@ -1,0 +1,10 @@
+import * from "test"
+import "_scope"
+
+import "parser/all"
+import "runtime/all"
+import "stdlib/all"
+import "regression/all"
+
+pop_scope()
+ensure_scopes_popped()
